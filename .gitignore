@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+project/
+
+# Model weights (large binary files)
+*.pth
+
+# Video files (large binary files)
+*.mp4
+
+# Output / intermediate results
+results/
+analysis_results/
+grid_search_output.log
+grid_search_results.json
+
+# Evaluation data (videos and labels)
+haruya/
+Evaluation Video/
+evaluation_results/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
