@@ -1,5 +1,8 @@
 # ViSTec - 卓球ストローク分類システム
 
+[![GitHub](https://img.shields.io/badge/GitHub-FinalViSTecModel-181717?logo=github)](https://github.com/haruyat0310-hash/FinalViSTecModel)
+[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Hruno%2FViSTec-yellow)](https://huggingface.co/Hruno/ViSTec)
+
 ## 概要
 
 ViSTec（Video Modeling for Sports Technique Recognition and Tactical Analysis）は、卓球の動画からストローク技術を認識・分類するシステムです。
@@ -182,6 +185,13 @@ ViSTec/
 4. **30フレーム抽出**: 前14 + 中心1 + 後15の合計30フレーム
 5. **境界処理**: 最初・最後付近のストロークポイントはスキップ
 6. **確率出力**: 各ストロークの分類確率も出力して精度を確認可能
+
+## リポジトリ
+
+| 場所 | URL | 内容 |
+|------|-----|------|
+| GitHub | https://github.com/haruyat0310-hash/FinalViSTecModel | コード・評価スクリプト・ドキュメント |
+| Hugging Face | https://huggingface.co/Hruno/ViSTec | 学習済みモデル（seg / cls） |
 
 ## 参考論文
 
